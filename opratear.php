@@ -1,13 +1,8 @@
 <?php
-// $a=10;
-// $b=10;
-// $c="10";
-// $d=5;
-// //  var_dump($a==$c);
+$a=10;
+$b=10;
+var_dump($a!==$b);
 
-//  var_dump($a===$c);
-
-//  var_dump($a!=$d);
 ?>
 
 <!-- <?php
@@ -32,16 +27,17 @@
 // ?> -->
 
 
-<?php
-$name = "rahul";
-$marks = 80;
+<!-- <?php
+// $name = "rahul";
+// $marks = 80;
 
-define("BONUS", 20); // constant, note: $ nahi lagta
+// define("BONUS", 20); // constant, note: $ nahi lagta
 
-$total = $marks + BONUS;
+// $total = $marks + BONUS;
 
-echo "Name: " . $name . "<br>";
-echo "Marks: " . $marks . "<br>";
-echo "Bonus: " . BONUS . "<br>";
-echo "Total: " . $total . "<br>";
-?>
+// echo "Name: " . $name . "<br>";
+// echo "Marks: " . $marks . "<br>";
+// echo "Bonus: " . BONUS . "<br>";
+// echo "Total: " . $total . "<br>";
+?> 
+
